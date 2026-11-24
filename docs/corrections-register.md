@@ -16,6 +16,7 @@ The living register of corrections to Zero-TAF's own published claims. Governanc
 | 10 | 2026-11-22 | "AOP-030 ... AOP-024/031/032/033/034" described as spec clauses | They are glossary concept identifiers (`aop-foundations`); normative counterparts are SEC-1..SEC-17 (`aop-spec`) | AOP repo contents |
 | 11 | 2026-11-22 | EU AI Act pressure framed for 2026 | Digital Omnibus (Reg (EU) 2026/1744, in force 27 Jul 2026) deferred high-risk duties to **2 Dec 2027** (Annex III) / **2 Aug 2028** (Annex I) | EUR-Lex text |
 | 12 | 2026-11-22 | OWASP ASI items cited without enumeration | Enumerated and verified: ASI01–ASI10, published 9 Dec 2025 | OWASP resource page |
+| 13 | 2026-11-24 | CR-ZTAF-003 reported "10 vector replays green" | The vector test was never collected (missing `unittest.TestCase` subclass) and, once run, exposed a second defect (`Ed25519PrivateKey.from_public_bytes` used for public keys — every signature verification silently returned False). Fixed same day; suite is 16 tests, all vectors pass, regeneration byte-identical. See FIND-0001 | FIND-0001; test logs |
 
 ## Register discipline
 
