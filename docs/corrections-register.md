@@ -21,3 +21,4 @@ The living register of corrections to Zero-TAF's own published claims. Governanc
 ## Register discipline
 
 A new correction: append a row; update affected documents in the same change; note the correction in the affected ADR only if the ADR states the corrected claim. Superseded claims are restated, not erased.
+| 14 | 2026-11-29 | CR-ZTAF-001 recorded MIT as "matching AOP, the direct sibling programme" | The AOP estate unified on **Apache-2.0** (their CR-046/ADR-0013, merged 2026-11-29). Zero-TAF's MIT is now a recorded, deliberate divergence (ADR-ZTAF-0008, owner directive "MIT consistently, exhaustively"); CR-ZTAF-001's text is preserved unedited per the record discipline | github.com/agentic-operating-procedure/aop-governance ADR-0013; ADR-ZTAF-0008 |
