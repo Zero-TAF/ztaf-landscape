@@ -2,7 +2,7 @@
 
 Baseline survey verified 2026-11-22 against primary sources where flagged; the OWASP AIVSS v1.0 addition was verified 2026-12-23 against the [OWASP project repository](https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system) and [OWASP project site](https://owasp.org/www-project-artificial-intelligence-vulnerability-scoring-system/). Full baseline evidence: `ztaf-governance/docs/foundational-research/01-landscape-dossier.md`.
 
-## 1. The field, in five categories
+## 1. The field, in six categories
 
 The 2025–2026 response to agentic risk spans six distinct categories. Each covers part of the problem; none, by itself, binds vulnerability severity to delegated authority, runtime enforcement, and independent decision evidence.
 
