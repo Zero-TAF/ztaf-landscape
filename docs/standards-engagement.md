@@ -1,6 +1,6 @@
 # Standards Engagement Traceability
 
-Status as of 2026-11-22; each row states the body/artifact, its current state, and Zero-TAF's planned action. Engagement beyond monitoring is gated by CR (ADR-ZTAF-0004).
+Status baseline 2026-11-22, with the AIVSS entry updated 2026-12-23; each row states the body/artifact, its current state, and Zero-TAF's planned action. Engagement beyond monitoring is gated by CR (ADR-ZTAF-0004).
 
 | Body / artifact | Status 2026-11-22 | Zero-TAF action |
 |---|---|---|
