@@ -2,7 +2,7 @@
 
 Status baseline 2026-11-22, with the AIVSS entry updated 2026-12-23; each row states the body/artifact, its current state, and Zero-TAF's planned action. Engagement beyond monitoring is gated by CR (ADR-ZTAF-0004).
 
-| Body / artifact | Status 2026-11-22 | Zero-TAF action |
+| Body / artifact | Status / publication | Zero-TAF action |
 |---|---|---|
 | NIST AI Agent Standards Initiative | Post-RFI (closed 9 Mar 2026); NCCoE concept paper closed 2 Apr 2026 with 600+ responses; SP 1800-series practice guide build starting ("iterative release model") | Participate as implementer when the build opens: nine-components ↔ ten-tenets map (this repo), mandate/evidence/grade design as implementation input |
 | NIST agent-identity tenets blog | Published 27 Oct 2026 | Cite as the assertion layer; the binding is the contribution (ADR-ZTAF-0001) |
